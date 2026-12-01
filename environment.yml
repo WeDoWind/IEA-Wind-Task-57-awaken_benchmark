@@ -1,0 +1,22 @@
+# Session environment for RenkuLab: a session launcher "created from code" builds its image
+# from this file. It holds the dependencies of the awaken_benchmark package; the notebooks import
+# the package itself from this repository's src/ folder, so edits to it take effect without
+# a rebuild. Keep in step with [project] dependencies in pyproject.toml, plus nbformat, which
+# Plotly needs to show a figure in a notebook (the "notebook" extra), and rasterio (the
+# "build" extra), so a session can also rebuild the record from the benchmark inputs. The
+# record comes from a data connector for 10.5281/zenodo.24574380; the observation tables are
+# built in the session from the inputs record's files on first read.
+name: awaken-benchmark
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy>=1.24
+  - pandas>=2.0
+  - pyarrow>=14
+  - plotly=7
+  - scipy>=1.10
+  - nbformat>=5.9
+  - xarray>=2023.1
+  - netCDF4>=1.6
+  - rasterio>=1.3

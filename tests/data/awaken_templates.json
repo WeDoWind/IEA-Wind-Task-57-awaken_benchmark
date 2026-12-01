@@ -1,0 +1,1574 @@
+{
+ "_comment": [
+  "Headers of the AWAKEN benchmark's three public submission templates, as downloaded from",
+  "the benchmark documentation's Box folders on 2026-11-26 (generated at 60 s: 1440 steps).",
+  "The data is all NaN; only the structure is pinned. tests/test_schema.py holds",
+  "awaken_benchmark.schema to it. Refresh by re-downloading and re-running the extraction."
+ ],
+ "templates": {
+  "turbine_response": {
+   "file": "template_turbine_response.nc",
+   "sha256": "897689208004b0043972ed3a6cdefc7d670b8e0f11a94100216a8a8a5f4d4f38",
+   "format": "NETCDF4",
+   "dimensions": {
+    "time": {
+     "length": 1440,
+     "unlimited": true
+    },
+    "num_turbines": {
+     "length": 214,
+     "unlimited": false
+    }
+   },
+   "variables": {
+    "hub_height_WS": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "num_turbines"
+     ],
+     "attributes": {}
+    },
+    "power": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "num_turbines"
+     ],
+     "attributes": {}
+    },
+    "time": {
+     "dtype": "<i8",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {
+      "units": "seconds since 2023-08-24 00:00:00",
+      "calendar": "gregorian"
+     }
+    }
+   },
+   "attributes": {
+    "turbine_names": [
+     "WAF1_WTG0001",
+     "WAF1_WTG0002",
+     "WAF1_WTG0003",
+     "WAF1_WTG0004",
+     "WAF1_WTG0005",
+     "WAF1_WTG0006",
+     "WAF1_WTG0007",
+     "WAF1_WTG0008",
+     "WAF1_WTG0009",
+     "WAF1_WTG0010",
+     "WAF1_WTG0011",
+     "WAF1_WTG0012",
+     "WAF1_WTG0013",
+     "WAF1_WTG0014",
+     "WAF1_WTG0015",
+     "WAF1_WTG0016",
+     "WAF1_WTG0017",
+     "WAF1_WTG0018",
+     "WAF1_WTG0019",
+     "WAF1_WTG0020",
+     "WAF1_WTG0021",
+     "WAF1_WTG0022",
+     "WAF1_WTG0023",
+     "WAF1_WTG0024",
+     "WAF1_WTG0025",
+     "WAF1_WTG0026",
+     "WAF1_WTG0027",
+     "WAF1_WTG0028",
+     "WAF1_WTG0029",
+     "WAF1_WTG0030",
+     "WAF1_WTG0031",
+     "WAF1_WTG0032",
+     "WAF1_WTG0033",
+     "WAF1_WTG0034",
+     "WAF1_WTG0035",
+     "WAF1_WTG0036",
+     "WAF1_WTG0037",
+     "WAF1_WTG0038",
+     "WAF1_WTG0039",
+     "WAF1_WTG0040",
+     "WAF1_WTG0041",
+     "WAF1_WTG0042",
+     "WAF1_WTG0043",
+     "WAF1_WTG0044",
+     "WAF1_WTG0045",
+     "WAF1_WTG0046",
+     "WAF1_WTG0047",
+     "WAF1_WTG0048",
+     "WAF1_WTG0049",
+     "WAF1_WTG0050",
+     "WAF1_WTG0051",
+     "WAF1_WTG0052",
+     "WAF1_WTG0053",
+     "WAF1_WTG0054",
+     "WAF1_WTG0055",
+     "WAF1_WTG0056",
+     "WAF1_WTG0057",
+     "WAF1_WTG0058",
+     "WAF1_WTG0059",
+     "WAF1_WTG0060",
+     "WAF1_WTG0061",
+     "WAF1_WTG0062",
+     "WAF1_WTG0063",
+     "WAF1_WTG0064",
+     "WAF1_WTG0065",
+     "WAF1_WTG0066",
+     "WAF1_WTG0067",
+     "WAF1_WTG0068",
+     "WAF1_WTG0069",
+     "WAF1_WTG0070",
+     "WAF1_WTG0071",
+     "WAF1_WTG0072",
+     "WAF1_WTG0073",
+     "WAF1_WTG0074",
+     "WAF1_WTG0075",
+     "WAF1_WTG0076",
+     "WAF1_WTG0077",
+     "WAF1_WTG0078",
+     "WAF1_WTG0079",
+     "WAF1_WTG0080",
+     "WAF1_WTG0081",
+     "WAF1_WTG0082",
+     "WAF1_WTG0083",
+     "WAF1_WTG0084",
+     "WAF1_WTG0085",
+     "WAF1_WTG0086",
+     "WAF1_WTG0087",
+     "WAF1_WTG0088",
+     "WAF1_WTG0089",
+     "WAF1_WTG0090",
+     "WAF1_WTG0091",
+     "WAF1_WTG0092",
+     "WAF1_WTG0093",
+     "WAF1_WTG0094",
+     "WAF1_WTG0095",
+     "WAF1_WTG0096",
+     "WAF1_WTG0097",
+     "WAF1_WTG0098",
+     "WAF1_WTG0099",
+     "WAF1_WTG0100",
+     "WAF1_WTG0101",
+     "WAF1_WTG0102",
+     "WAF1_WTG0103",
+     "WAF1_WTG0104",
+     "WAF1_WTG0105",
+     "WAF1_WTG0106",
+     "WAF1_WTG0107",
+     "WAF1_WTG0108",
+     "WAF1_WTG0109",
+     "WAF1_WTG0110",
+     "WAF1_WTG0111",
+     "WAF1_WTG0112",
+     "WAF1_WTG0113",
+     "WAF1_WTG0114",
+     "WAF1_WTG0115",
+     "WAF1_WTG0116",
+     "WAF1_WTG0117",
+     "WAF1_WTG0118",
+     "WAF1_WTG0119",
+     "WAF1_WTG0120",
+     "WAF1_WTG0121",
+     "WAF1_WTG0122",
+     "WAF1_WTG0123",
+     "WAF1_WTG0124",
+     "WAF1_WTG0125",
+     "WAF1_WTG0126",
+     "WIT_USKPL_SS001_WT001",
+     "WIT_USKPL_SS001_WT002",
+     "WIT_USKPL_SS001_WT003",
+     "WIT_USKPL_SS001_WT004",
+     "WIT_USKPL_SS001_WT005",
+     "WIT_USKPL_SS001_WT006",
+     "WIT_USKPL_SS001_WT007",
+     "WIT_USKPL_SS001_WT008",
+     "WIT_USKPL_SS001_WT009",
+     "WIT_USKPL_SS001_WT010",
+     "WIT_USKPL_SS001_WT011",
+     "WIT_USKPL_SS001_WT012",
+     "WIT_USKPL_SS001_WT013",
+     "WIT_USKPL_SS001_WT014",
+     "WIT_USKPL_SS001_WT015",
+     "WIT_USKPL_SS001_WT016",
+     "WIT_USKPL_SS001_WT017",
+     "WIT_USKPL_SS001_WT018",
+     "WIT_USKPL_SS001_WT019",
+     "WIT_USKPL_SS001_WT020",
+     "WIT_USKPL_SS001_WT021",
+     "WIT_USKPL_SS001_WT022",
+     "WIT_USKPL_SS001_WT023",
+     "WIT_USKPL_SS001_WT024",
+     "WIT_USKPL_SS001_WT025",
+     "WIT_USKPL_SS001_WT026",
+     "WIT_USKPL_SS001_WT027",
+     "WIT_USKPL_SS001_WT028",
+     "WIT_USKPL_SS001_WT029",
+     "WIT_USKPL_SS001_WT030",
+     "WIT_USKPL_SS001_WT031",
+     "WIT_USKPL_SS001_WT032",
+     "WIT_USKPL_SS001_WT033",
+     "WIT_USKPL_SS001_WT034",
+     "WIT_USKPL_SS001_WT035",
+     "WIT_USKPL_SS001_WT036",
+     "WIT_USKPL_SS001_WT037",
+     "WIT_USKPL_SS001_WT038",
+     "WIT_USKPL_SS001_WT039",
+     "WIT_USKPL_SS001_WT040",
+     "WIT_USKPL_SS001_WT041",
+     "WIT_USKPL_SS001_WT042",
+     "WIT_USKPL_SS001_WT043",
+     "WIT_USKPL_SS001_WT044",
+     "WIT_USKPL_SS001_WT045",
+     "WIT_USKPL_SS001_WT046",
+     "WIT_USKPL_SS001_WT047",
+     "WIT_USKPL_SS001_WT048",
+     "WIT_USKPL_SS001_WT049",
+     "WIT_USKPL_SS001_WT050",
+     "WIT_USKPL_SS001_WT051",
+     "WIT_USKPL_SS001_WT052",
+     "WIT_USKPL_SS001_WT053",
+     "WIT_USKPL_SS001_WT054",
+     "WIT_USKPL_SS001_WT055",
+     "WIT_USKPL_SS001_WT056",
+     "WIT_USKPL_SS001_WT057",
+     "WIT_USKPL_SS001_WT058",
+     "WIT_USKPL_SS001_WT059",
+     "WIT_USKPL_SS001_WT060",
+     "WIT_USKPL_SS001_WT061",
+     "WIT_USKPL_SS001_WT062",
+     "WIT_USKPL_SS001_WT063",
+     "WIT_USKPL_SS001_WT064",
+     "WIT_USKPL_SS001_WT065",
+     "WIT_USKPL_SS001_WT066",
+     "WIT_USKPL_SS001_WT067",
+     "WIT_USKPL_SS001_WT068",
+     "WIT_USKPL_SS001_WT069",
+     "WIT_USKPL_SS001_WT070",
+     "WIT_USKPL_SS001_WT071",
+     "WIT_USKPL_SS001_WT072",
+     "WIT_USKPL_SS001_WT073",
+     "WIT_USKPL_SS001_WT074",
+     "WIT_USKPL_SS001_WT075",
+     "WIT_USKPL_SS001_WT076",
+     "WIT_USKPL_SS001_WT077",
+     "WIT_USKPL_SS001_WT078",
+     "WIT_USKPL_SS001_WT079",
+     "WIT_USKPL_SS001_WT080",
+     "WIT_USKPL_SS001_WT081",
+     "WIT_USKPL_SS001_WT082",
+     "WIT_USKPL_SS001_WT083",
+     "WIT_USKPL_SS001_WT084",
+     "WIT_USKPL_SS001_WT085",
+     "WIT_USKPL_SS001_WT086",
+     "WIT_USKPL_SS001_WT087",
+     "WIT_USKPL_SS001_WT088"
+    ],
+    "time": "UTC dates"
+   },
+   "coordinates": {},
+   "time": {
+    "first": 0,
+    "step": 60,
+    "n": 1440
+   }
+  },
+  "inflow": {
+   "file": "template_inflow.nc",
+   "sha256": "6180a474c60e12423ba8965d584accd2cc86d171916bb269f186b0d45ce497d0",
+   "format": "NETCDF4",
+   "dimensions": {
+    "time": {
+     "length": 1440,
+     "unlimited": false
+    },
+    "height_lidar": {
+     "length": 37,
+     "unlimited": false
+    },
+    "height_assist": {
+     "length": 40,
+     "unlimited": false
+    }
+   },
+   "variables": {
+    "u_siteA1": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "u_siteA2": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "u_siteB": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "u_siteE36": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "v_siteA1": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "v_siteA2": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "v_siteB": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "v_siteE36": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "WS_siteA1": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "WS_siteA2": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "WS_siteB": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "WS_siteE36": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "w_siteA1": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "w_siteA2": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "w_siteB": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "w_siteE36": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "WD_siteA1": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "WD_siteA2": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "WD_siteB": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "WD_siteE36": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "TI_siteA1": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "TI_siteA2": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "TI_siteB": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "TI_siteE36": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "TKE_siteA1": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "TKE_siteA2": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "TKE_siteB": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "TKE_siteE36": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "T_siteB": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_assist"
+     ],
+     "attributes": {}
+    },
+    "T_siteE36": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_assist"
+     ],
+     "attributes": {}
+    },
+    "u_sfc_siteA1": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "u_sfc_siteA2": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "u_sfc_siteA5": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "v_sfc_siteA1": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "v_sfc_siteA2": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "v_sfc_siteA5": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "w_sfc_siteA1": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "w_sfc_siteA2": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "w_sfc_siteA5": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "WS_sfc_siteA1": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "WS_sfc_siteA2": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "WS_sfc_siteA5": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "WD_sfc_siteA1": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "WD_sfc_siteA2": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "WD_sfc_siteA5": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "TI_sfc_siteA1": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "TI_sfc_siteA2": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "TI_sfc_siteA5": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "TKE_sfc_siteA1": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "TKE_sfc_siteA2": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "TKE_sfc_siteA5": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "L_sfc_siteA1": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "L_sfc_siteA2": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "L_sfc_siteA5": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "time": {
+     "dtype": "<i8",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {
+      "units": "seconds since 2023-08-24 00:00:00",
+      "calendar": "gregorian"
+     }
+    },
+    "height_lidar": {
+     "dtype": "<i8",
+     "dimensions": [
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "height_assist": {
+     "dtype": "<i8",
+     "dimensions": [
+      "height_assist"
+     ],
+     "attributes": {}
+    }
+   },
+   "attributes": {
+    "time": "UTC dates",
+    "height_lidar_units": "m a.g.l.",
+    "height_assist_units": "m a.g.l."
+   },
+   "coordinates": {
+    "height_lidar": [
+     40,
+     50,
+     60,
+     70,
+     80,
+     90,
+     100,
+     110,
+     120,
+     130,
+     140,
+     150,
+     160,
+     170,
+     180,
+     190,
+     200,
+     210,
+     220,
+     230,
+     240,
+     250,
+     260,
+     270,
+     280,
+     290,
+     300,
+     310,
+     320,
+     330,
+     340,
+     350,
+     360,
+     370,
+     380,
+     390,
+     400
+    ],
+    "height_assist": [
+     0,
+     10,
+     21,
+     33,
+     46,
+     61,
+     77,
+     95,
+     114,
+     136,
+     159,
+     185,
+     214,
+     245,
+     280,
+     318,
+     359,
+     405,
+     456,
+     512,
+     573,
+     640,
+     714,
+     795,
+     885,
+     983,
+     1092,
+     1211,
+     1342,
+     1486,
+     1645,
+     1819,
+     2011,
+     2223,
+     2455,
+     2710,
+     2991,
+     3300,
+     3640,
+     4014
+    ]
+   },
+   "time": {
+    "first": 0,
+    "step": 60,
+    "n": 1440
+   }
+  },
+  "wake": {
+   "file": "template_wake.nc",
+   "sha256": "ea8e01b917bb5b94f2f81ecab9c773d5c0513263ccea7d80306735166edbeec7",
+   "format": "NETCDF4",
+   "dimensions": {
+    "time": {
+     "length": 1440,
+     "unlimited": false
+    },
+    "height_lidar": {
+     "length": 37,
+     "unlimited": false
+    },
+    "height_assist": {
+     "length": 40,
+     "unlimited": false
+    },
+    "x_nacelle_lidar": {
+     "length": 32,
+     "unlimited": false
+    },
+    "y_nacelle_lidar": {
+     "length": 40,
+     "unlimited": false
+    }
+   },
+   "variables": {
+    "u_siteC1a": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "u_siteH": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "u_siteGC": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "v_siteC1a": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "v_siteH": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "v_siteGC": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "WS_siteC1a": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "WS_siteH": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "WS_siteGC": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "w_siteC1a": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "w_siteH": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "w_siteGC": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "WD_siteC1a": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "WD_siteH": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "WD_siteGC": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "TI_siteC1a": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "TI_siteH": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "TI_siteGC": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "TKE_siteC1a": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "TKE_siteH": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "TKE_siteGC": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "T_siteH": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_assist"
+     ],
+     "attributes": {}
+    },
+    "T_siteC1a": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_assist"
+     ],
+     "attributes": {}
+    },
+    "T_siteG": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_assist"
+     ],
+     "attributes": {}
+    },
+    "T_siteGC": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "height_assist"
+     ],
+     "attributes": {}
+    },
+    "u_sfc_siteC1a": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "u_sfc_siteG": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "u_sfc_siteH": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "v_sfc_siteC1a": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "v_sfc_siteG": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "v_sfc_siteH": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "w_sfc_siteC1a": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "w_sfc_siteG": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "w_sfc_siteH": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "WS_sfc_siteC1a": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "WS_sfc_siteG": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "WS_sfc_siteH": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "WD_sfc_siteC1a": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "WD_sfc_siteG": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "WD_sfc_siteH": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "TI_sfc_siteC1a": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "TI_sfc_siteG": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "TI_sfc_siteH": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "TKE_sfc_siteC1a": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "TKE_sfc_siteG": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "TKE_sfc_siteH": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "L_sfc_siteC1a": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "L_sfc_siteG": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "L_sfc_siteH": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {}
+    },
+    "WS_plane27m": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "x_nacelle_lidar",
+      "y_nacelle_lidar"
+     ],
+     "attributes": {}
+    },
+    "WD_plane27m": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "x_nacelle_lidar",
+      "y_nacelle_lidar"
+     ],
+     "attributes": {}
+    },
+    "WS_plane59m": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "x_nacelle_lidar",
+      "y_nacelle_lidar"
+     ],
+     "attributes": {}
+    },
+    "WD_plane59m": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "x_nacelle_lidar",
+      "y_nacelle_lidar"
+     ],
+     "attributes": {}
+    },
+    "WS_plane90m": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "x_nacelle_lidar",
+      "y_nacelle_lidar"
+     ],
+     "attributes": {}
+    },
+    "WD_plane90m": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "x_nacelle_lidar",
+      "y_nacelle_lidar"
+     ],
+     "attributes": {}
+    },
+    "WS_plane122m": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "x_nacelle_lidar",
+      "y_nacelle_lidar"
+     ],
+     "attributes": {}
+    },
+    "WD_plane122m": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "x_nacelle_lidar",
+      "y_nacelle_lidar"
+     ],
+     "attributes": {}
+    },
+    "WS_plane154m": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "x_nacelle_lidar",
+      "y_nacelle_lidar"
+     ],
+     "attributes": {}
+    },
+    "WD_plane154m": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "x_nacelle_lidar",
+      "y_nacelle_lidar"
+     ],
+     "attributes": {}
+    },
+    "WS_plane217m": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "x_nacelle_lidar",
+      "y_nacelle_lidar"
+     ],
+     "attributes": {}
+    },
+    "WD_plane217m": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "x_nacelle_lidar",
+      "y_nacelle_lidar"
+     ],
+     "attributes": {}
+    },
+    "WS_plane281m": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "x_nacelle_lidar",
+      "y_nacelle_lidar"
+     ],
+     "attributes": {}
+    },
+    "WD_plane281m": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "x_nacelle_lidar",
+      "y_nacelle_lidar"
+     ],
+     "attributes": {}
+    },
+    "WS_plane344m": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "x_nacelle_lidar",
+      "y_nacelle_lidar"
+     ],
+     "attributes": {}
+    },
+    "WD_plane344m": {
+     "dtype": "<f4",
+     "dimensions": [
+      "time",
+      "x_nacelle_lidar",
+      "y_nacelle_lidar"
+     ],
+     "attributes": {}
+    },
+    "time": {
+     "dtype": "<i8",
+     "dimensions": [
+      "time"
+     ],
+     "attributes": {
+      "units": "seconds since 2023-08-24 00:00:00",
+      "calendar": "gregorian"
+     }
+    },
+    "height_lidar": {
+     "dtype": "<i8",
+     "dimensions": [
+      "height_lidar"
+     ],
+     "attributes": {}
+    },
+    "height_assist": {
+     "dtype": "<i8",
+     "dimensions": [
+      "height_assist"
+     ],
+     "attributes": {}
+    },
+    "x_nacelle_lidar": {
+     "dtype": "<i8",
+     "dimensions": [
+      "x_nacelle_lidar"
+     ],
+     "attributes": {}
+    },
+    "y_nacelle_lidar": {
+     "dtype": "<i8",
+     "dimensions": [
+      "y_nacelle_lidar"
+     ],
+     "attributes": {}
+    }
+   },
+   "attributes": {
+    "time": "UTC dates",
+    "height_lidar_units": "m a.g.l.",
+    "height_assist_units": "m a.g.l.",
+    "x_nacelle_lidar_units": "m a.g.l.",
+    "y_nacelle_lidar_units": "m a.g.l."
+   },
+   "coordinates": {
+    "height_lidar": [
+     40,
+     50,
+     60,
+     70,
+     80,
+     90,
+     100,
+     110,
+     120,
+     130,
+     140,
+     150,
+     160,
+     170,
+     180,
+     190,
+     200,
+     210,
+     220,
+     230,
+     240,
+     250,
+     260,
+     270,
+     280,
+     290,
+     300,
+     310,
+     320,
+     330,
+     340,
+     350,
+     360,
+     370,
+     380,
+     390,
+     400
+    ],
+    "height_assist": [
+     0,
+     10,
+     21,
+     33,
+     46,
+     61,
+     77,
+     95,
+     114,
+     136,
+     159,
+     185,
+     214,
+     245,
+     280,
+     318,
+     359,
+     405,
+     456,
+     512,
+     573,
+     640,
+     714,
+     795,
+     885,
+     983,
+     1092,
+     1211,
+     1342,
+     1486,
+     1645,
+     1819,
+     2011,
+     2223,
+     2455,
+     2710,
+     2991,
+     3300,
+     3640,
+     4014
+    ],
+    "x_nacelle_lidar": [
+     0,
+     127,
+     254,
+     381,
+     508,
+     635,
+     762,
+     889,
+     1016,
+     1143,
+     1270,
+     1397,
+     1524,
+     1651,
+     1778,
+     1905,
+     2032,
+     2159,
+     2286,
+     2413,
+     2540,
+     2667,
+     2794,
+     2921,
+     3048,
+     3175,
+     3302,
+     3429,
+     3556,
+     3683,
+     3810,
+     3937
+    ],
+    "y_nacelle_lidar": [
+     -2540,
+     -2413,
+     -2286,
+     -2159,
+     -2032,
+     -1905,
+     -1778,
+     -1651,
+     -1524,
+     -1397,
+     -1270,
+     -1143,
+     -1016,
+     -889,
+     -762,
+     -635,
+     -508,
+     -381,
+     -254,
+     -127,
+     0,
+     127,
+     254,
+     381,
+     508,
+     635,
+     762,
+     889,
+     1016,
+     1143,
+     1270,
+     1397,
+     1524,
+     1651,
+     1778,
+     1905,
+     2032,
+     2159,
+     2286,
+     2413
+    ]
+   },
+   "time": {
+    "first": 0,
+    "step": 60,
+    "n": 1440
+   }
+  }
+ }
+}

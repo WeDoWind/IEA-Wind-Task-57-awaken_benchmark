@@ -1,0 +1,28 @@
+# Data — never commit. Built from the benchmark inputs, fetched from Zenodo or mounted by
+# Renku. Anchored: tests/data/ holds a pinned copy of the lidar ontology and is committed.
+/data/
+*.parquet
+*.zip
+
+# Notebook outputs are stripped before commit (see README)
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+# Anchored: src/awaken_benchmark/build/ is a package, not a build artefact.
+/build/
+/dist/
+.pytest_cache/
+.ruff_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# uv lock (library, not an app - pyproject floors are the contract)
+uv.lock

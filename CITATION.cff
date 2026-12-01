@@ -1,0 +1,95 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or the derived data tables, please cite the AWAKEN benchmark
+  papers below. The benchmark inputs are CC BY 4.0 and require attribution to Bodini
+  et al. regardless of how you obtained them.
+title: "IEA Wind Task 57 - AWAKEN wind farm wake benchmark: analysis-ready data and figure reproductions"
+abstract: >-
+  Analysis-ready tables and interactive notebooks for the AWAKEN King Plains wind farm
+  wake benchmark of IEA Wind Task 57 (JAM - Joint Assessment of Wind Energy Models).
+  Reproduces the figures of Bodini et al. (2026) Parts 1 and 2
+  from tidy Parquet rather than from the 52 heterogeneous netCDF files of the three phase
+  archives. The participants' model submissions are not available; the
+  observational layers are complete and the submission schema is implemented against the
+  benchmark's own public netCDF templates.
+type: software
+version: 0.1.0
+date-released: "2026-09-19"
+license: MIT
+repository-code: "https://github.com/WeDoWind/IEA-Wind-Task-57-awaken_benchmark"
+keywords:
+  - IEA Wind TCP
+  - IEA Wind Task 57
+  - JAM
+  - AWAKEN
+  - wind farm wakes
+  - wake modelling
+  - validation
+  - FAIR data
+  - Croissant
+authors:
+  - name: "IEA Wind TCP Task 57 (JAM)"
+    website: "https://iea-wind.org/task57/"
+
+references:
+  - type: article
+    title: "The AWAKEN wind farm benchmark - Part 2: Modeling results"
+    year: 2026
+    journal: "Wind Energy Science"
+    volume: 11
+    start: 3107
+    end: 3135
+    doi: 10.5194/wes-11-3107-2026
+    authors:
+      - family-names: Bodini
+        given-names: Nicola
+      - family-names: Moriarty
+        given-names: Patrick
+      - family-names: Thedin
+        given-names: Regis
+      - name: "and 30 others"
+
+  - type: article
+    title: "The AWAKEN wind farm benchmark - Part 1: Observed conditions"
+    year: 2026
+    journal: "Wind Energy Science"
+    volume: 11
+    start: 4093
+    end: 4110
+    doi: 10.5194/wes-11-4093-2026
+    authors:
+      - family-names: Bodini
+        given-names: Nicola
+      - name: "and 6 others"
+
+  - type: data
+    title: "Wind Farm Wake Benchmark Metadata (IEA Wind Task 57 AWAKEN)"
+    # The record this code reads; the concept DOI resolves to its newest version
+    # (version 1.0.0 is 10.5281/zenodo.24574380).
+    doi: 10.5281/zenodo.24574379
+    year: 2026
+    authors:
+      - family-names: Marykovskiy
+        given-names: Yuriy
+        orcid: "https://orcid.org/0000-0002-6570-6966"
+
+  - type: data
+    title: "AWAKEN wind farm wake benchmark inputs"
+    year: 2025
+    doi: 10.5281/zenodo.15623845
+    license: CC-BY-4.0
+    authors:
+      - family-names: Bodini
+        given-names: Nicola
+
+  - type: article
+    title: >-
+      An international benchmark for wind plant wakes from the American WAKE ExperimeNt
+      (AWAKEN)
+    year: 2024
+    journal: "Journal of Physics: Conference Series"
+    volume: 2767
+    doi: 10.1088/1742-6596/2767/9/092034
+    authors:
+      - family-names: Bodini
+        given-names: Nicola
