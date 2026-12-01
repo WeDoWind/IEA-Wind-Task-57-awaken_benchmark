@@ -259,6 +259,26 @@ applied). `awaken_benchmark.data` reads them like the tables: `data.turbines()`,
 files behind one table. The three archives hold 148 files but only 69 distinct ones; the
 rest repeat between phases, `duplicate_of` says so, and a repeated file is fetched once.
 
+Each observation table has its own reader. The first call builds the table if its Parquet
+file is in neither the record's folder nor `./data`; the download counts each file once:
+
+| function | builds | netCDF files | download | Parquet |
+|---|---|---|---|---|
+| `data.scada()` | `awaken.archive.scada.parquet` | 2 | 2.3 MB | 2.5 MB |
+| `data.lidar_profiles()` | `awaken.archive.lidar_profiles.parquet` | 12 | 2.3 MB | 2.8 MB |
+| `data.lidar_profiles(high_rate=True)` | `awaken.archive.lidar_highrate.parquet` | 5 | 154.8 MB | 224.5 MB |
+| `data.sonic()` | `awaken.archive.sonic.parquet` | 6 | <0.1 MB | <0.1 MB |
+| `data.assist()` | `awaken.archive.assist.parquet` | 6 | 0.2 MB | 0.3 MB |
+| `data.air_density()` | `awaken.archive.air_density.parquet` | 1 | <0.1 MB | <0.1 MB |
+| `data.nacelle_lidar()` | `awaken.archive.nacelle_lidar.parquet` | 3 | 4.3 MB | 4.8 MB |
+
+The filter arguments (`site=`, `phase=`, …) do not change what is built: the whole table
+is built, once. A table read in a running session stays in memory, so a deleted Parquet
+file is rebuilt only after a kernel restart. Nothing else in `awaken_benchmark.data` builds
+anything: the reference tables come from `croissant.json`, `data.terrain()` reads the
+record, and `data.modelled_power()` raises, since the submissions are not available. The
+notebooks need only `scada`, `lidar_profiles` and, for Part 1, `sonic`.
+
 **What Croissant tooling can and cannot do with it.** mlcroissant validates the sidecar and
 loads the reference tables and the terrain. It does not read netCDF, so for an observation
 table it downloads the whole archive and then stops; the record set describes that table
